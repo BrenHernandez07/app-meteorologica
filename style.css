@@ -182,3 +182,27 @@ hr {
     height: 350px;
   }
 }
+/* ===========================
+   Sección de contacto
+=========================== */
+
+.contact-footer {
+  width: 100%;
+  max-width: 900px;
+  margin-top: 30px;
+  padding: 20px;
+  text-align: center;
+  color: #dbeafe;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  box-sizing: border-box;
+}
+
+.contact-footer h2 {
+  margin: 0 0 10px;
+  color: #4acfde;
+  font-size: 1.3rem;
+}
+
+.contact-footer p {
+  margin: 5px 0;
+}
